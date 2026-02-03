@@ -1,0 +1,127 @@
+This, of course, is a re-phrasing of Tables 2.13 to 2.20, which showed assets and
+expenses on the left, and the other items on the right. The equation links
+together the five ‘elements’ of the financial statements. As explained in the
+Annex to this chapter, the items on the left (the applications) are called debits in
+the double-entry system, and the items on the right (the sources) are called
+credits.
+Why it matters
+n The self-balancing nature of the accounting system shows up certain types of errors
+very efficiently.
+n The equations are needed in computer systems that run the accounting of busi
+nesses.
+There is one further implication of all this, concerning the exact definitions of
+the five elements of the financial statements. The equity needs no separate defin
+ition because it rests on differences in the other four. However, there is a practical
+problem with the definitions of the other four elements, as will now be explained.
+Let us take the resources as in our examples. In principle, as explained before,
+there should be no contradiction here, because:
+(a) Assets # the resources with remaining future benefits at the period end; and
+(b) Expenses # the resources used up in the period.
+It is time-consuming to have to measure both. Judgement is required in the
+measurement of either because there will be doubt about which category to put
+some resources into. Consequently, in practice, two solutions are available:
+1. Expenses # resources used up in the period. Therefore
+Assets # the rest of the resources.
+2. Assets # resources with remaining future benefits at the period end. Therefore
+Expenses # the rest of the resources.
+Method 1 above, giving primacy to the definition of ‘expense’ (and ‘revenue’),
+has been the traditional way of doing accounting. It concentrates on transactions
+in a period. It leaves assets (and changes in their values) as a secondary consider
+ation. However, from the 1970s onwards there have been moves towards Method
+2, giving primacy to the definition of ‘asset’ (and ‘liability’). This is now the IASB’s
+approach when setting accounting standards. This major point affects many
+issues and will be taken further in later chapters.
+The important point about these equations is the generality of their truth and
+application. To illustrate this generality, consider the classic schoolroom problem
+of the tank of water containing a given number of litres. A tap is pouring water in
+at the top at a given rate per hour, and water is leaking out of the bottom at a
+given rate per hour. Clearly, (opening water) ! (water in) 0 (water out) # (closing
+water). If we know any three of these items, we can find the fourth. Further, it
+does not matter how the water is measured, provided it is measured in the same
+way all the time; consistency must be applied.
+The idea of using equations can be carried further by combining these equa
+tions, as follows (ignoring transactions with owners, such as drawings):
+When you work out all the pluses and minuses on your sheet of paper, you
+should arrive at the final position as shown in Table 2.20 – but what does it
+mean? The bottom half of Table 2.20, the revenues and expenses, is an income
+statement. It contains all the positive parts of the profit calculation (the revenues)
+and all the negative parts of the profit calculation (the expenses). One can extract
+the bottom half from Table 2.20 and present this as the detailed profit calculation– a detailed statement of the result of trading for the period. In total, the revenues
+are e35,000 and the expenses are e19,000. The profit is the difference between the
+two, i.e. e16,000.
+Table 2.20 may be looked upon in the following manner at first. The profit (the
+excess of revenues over expenses) is clearly a source. Since at all times the sources
+into the business must equal the applications by the business, it follows that the
+income statement (the whole of the bottom half of Table 2.20) can be replaced by
+the single profit number of e16,000 on the sources side in the top half of the
+table. This half of the table is, of course, the balance sheet. Replacing the revenues
+and expenses parts of Table 2.20 by the single profit figure in the balance sheet as
+a claim leads us exactly to Table 2.11 (check back for yourself). This profit, as
+shown earlier, represents an additional ownership claim on the business.
+Second, one could look at Table 2.20 and think purely numerically. The bottom
+half, the income statement half, has an excess of e16,000 on the right-hand side.
+The top half, the balance sheet half, has an excess of e16,000 on the left-hand
+side. How can each part balance out? The answer, in purely numerical terms, is
+that e16,000 can be put into the left-hand side of the bottom half, and be called
+profit. Then e16,000 can be put into the right-hand side of the top half, and be
+called profit. The bottom half can now be dropped away altogether (as it consists
+of an equal number of pluses and minuses), leaving a balance sheet that
+balances. The logical interrelationship can be summarized as follows:Transaction 6 involves the payment of the wages bill for the period. Two points
+need to be recognized here: (a) the asset or resource of cash has gone down by
+e4,000; and (b) e4,000 of resources have been used in the operating process of the
+business, i.e. e4,000 has now become an expense. This e4,000 expense needs to be
+matched against the sales proceeds as part of the overall profit calculation for the
+operating period. This thinking leads to the position shown in Table 2.18.Transaction 5 is more interesting. This gives rise to a revenue because some inven
+tory has been sold for e35,000 and therefore puts a e35,000 sales figure into the rev
+enues section of our table. As some of the resources have now been used, i.e. some of
+the assets have become expenses, an amount of e15,000 needs to be removed from
+the asset figure for inventory and added to the expenses figure. We might call it the
+cost of goods sold. On the other hand an extra resource has been created – an extra
+asset. The business is now owed e35,000, which it was not owed before, and this new
+item – this receivable of e35,000 – needs to be added to the assets section. When you
+have incorporated these adjustments on to your sheet of paper, in terms of pluses and
+minuses, you should arrive at the position shown in Table 2.17.Compare this with Table 2.7. Totals have been put in on each of these tables, both
+for each of the four quarters and for each of the two sides. This is just to prove at each
+stage that the system is working properly both logically and numerically. There is no
+need for you to do this on your large sheet of paper and, indeed, since you are record
+ing the adjustments cumulatively you would find it very messy to try to do so. Your
+sheet of paper should at this point look like Table 2.16.It has been shown that any transaction, event or adjustment can be recorded in a
+given balance sheet to produce a new and updated balance sheet. Also, provided
+that one follows the logic of the resources-and-claims idea, the new balance sheet
+must inevitably balance.
+It would be possible to carry on this process in the same way for ever,
+producing an endless series of instant balance sheets. This would not be very
+practicable, however. Users of accounting information may wish to see balance
+sheets monthly, half-yearly or yearly. They may also require current and
+ongoing information about the results of the operating activities of the business.
+In order to provide this, it is necessary to collect together and summarize those
+items that are part of the calculation of the profit figure for the particular period
+concerned.
+The transaction that led to profit in the example in Section 2.2 (the sale of
+inventory) was expressed as an increase in assets. The transaction that led to a
+reduction in the profit (the wages) was expressed as a fall in assets. The calcula
+tion of profit will generally consist of these positive and negative elements.
+When the business makes a sale, then the proceeds of the sale are a positive part
+of the profit calculation, which is referred to as a revenue. On the other hand, the
+operating process involves the consumption of some business resources, an
+expense, which is the negative part. In the example explored in detail earlier,
+there were two such items. First, the resource of inventory was used, and so the
+original cost of the used inventory was included as a negative component of
+the profit calculation. Second, some of the resource of cash was used to pay the
+wages that had necessarily been incurred in the process of the business
+operations. The cost of these wages is also a negative component of the profit
+calculation. The two components can be seen in the ‘owner’ column of
+Table 2.4.
+The income statement (sometimes called the profit and loss account) reports
+on flows of revenues and expenses of a period, whereas a balance sheet reports on
+the financial position (i.e. the stock of resources and claims) at the balance sheet
+date. Figure 2.1 shows this diagrammatically. From time to time (perhaps yearly),
+the balance sheet is drawn up to show the financial position at that particular
+point in time. For example, in Figure 2.1, the balance sheet is drawn up at
+31 December 20X1 and again at 31 December 20X2. During the year 20X2,
+assuming that the owners have not introduced or withdrawn capital, the expla
+nation for the changing balance sheet is the operations of the company. On
+balance, the assets of the company will have grown in 20X2 if there is an excess
+of revenues over expenses. The balance of the assets over the liabilities is called
+the net assets. This profit can also be seen as the size of (and the cause of) the
+increase in equity in year 20X2.
